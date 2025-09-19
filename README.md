@@ -1,6 +1,6 @@
 # Rock Paper Scissors
 
-Simple Rock Paper Scissors game with both CLI and Tkinter GUI.
+Vibe coding experiment creating a simple Rock Paper Scissors game with both CLI and Tkinter GUI.
 
 Requirements
 - Python 3 (Tkinter is part of the standard library on most systems)
